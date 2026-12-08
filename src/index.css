@@ -1,43 +1,68 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #f3ece0; /* fundo da página (creme) */
-  --color-surface: #faf6ef; /* fundo de cartões e painéis */
-  --color-surface-raised: #fdfbf7; /* fundo de modais (uma camada acima) */
-  --color-on-surface: #4a3b31; /* texto principal (marrom escuro) */
-  --color-on-surface-muted: #8a7a6b; /* texto secundário, mais apagado */
-  --color-outline: #dcd0bf; /* bordas e linhas divisórias */
-  --color-primary: #ef8c6f; /* coral: ação principal */
-  --color-primary-pressed: #d9755a; /* coral mais escuro: hover e links */
-  --color-secondary: #8fb894; /* sálvia */
-  --color-accent: #f3c267; /* âmbar */
-  --color-success: #8fb894; /* sucesso (mesmo tom da sálvia) */
-  --color-danger: #e2777a; /* erro e ações destrutivas */
-  --font-sans: system-ui, -apple-system, 'Segoe UI', ui-sans-serif, sans-serif;
-  --font-display: system-ui, ui-rounded, -apple-system, 'Segoe UI', ui-sans-serif, sans-serif;
-  --text-md: 1.125rem; /* 18px — o Tailwind não tem "md", criamos */
-  --text-lg: 1.375rem; /* 22px */
-  --text-xl: 1.75rem; /* 28px — títulos de página */
-  --text-2xl: 2.25rem; /* 36px — números grandes */
-  --text-3xl: 3rem; /* 48px — título da Landing */
+  /* Cores principais */
+  --color-background: #FAE653;
+  --color-surface: #FABF00;
+  --color-surface-raised: #FADB00;
+
+  /* Tipografia */
+  --color-on-surface: #3D3000;
+  --color-on-surface-muted: #756000;
+
+  /* Bordas */
+  --color-outline: #D9A900;
+
+  /* Cores de ação */
+  --color-primary: #FAA000;
+  --color-primary-pressed: #FABF00;
+
+  /* Cores complementares */
+  --color-secondary: #8EFA00;
+  --color-accent: #F6FA00;
+
+  /* Estados */
+  --color-success: #8EFA00;
+  --color-danger: #D94B35;
+
+  /* Tipografia */
+  --font-sans: system-ui, -apple-system, 'Segoe UI',
+    ui-sans-serif, sans-serif;
+
+  --font-display: system-ui, ui-rounded, -apple-system,
+    'Segoe UI', ui-sans-serif, sans-serif;
+
+  --text-md: 1.125rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 3rem;
+
   --leading-tight: 1.15;
   --leading-relaxed: 1.65;
-  --radius-sm: 16px; /* badges e itens pequenos */
-  --radius-md: 24px; /* botões e campos */
-  --radius-lg: 32px; /* cartões */
-  --shadow-sm: -4px -4px 8px rgba(255, 255, 255, 0.7), 4px 4px 8px rgba(174, 141, 112, 0.25);
-  --shadow-md: -8px -8px 16px rgba(255, 255, 255, 0.7), 8px 8px 16px rgba(174, 141, 112, 0.3);
-  --shadow-lg: -12px -12px 32px rgba(255, 255, 255, 0.6), 12px 12px 32px rgba(174, 141, 112, 0.35);
-  --shadow-pressed: inset -6px -6px 12px rgba(255, 255, 255, 0.5), inset 6px 6px 12px rgba(174, 141, 112,
-  0.3);
-  --container-narrow: 680px; /* páginas de leitura e formulário */
-  --container-wide: 1200px; /* seções largas da Landing */
+
+  /* Bordas arredondadas */
+  --radius-sm: 16px;
+  --radius-md: 24px;
+  --radius-lg: 32px;
+
+  /* Sombras */
+  --shadow-sm: 0 4px 12px rgba(80, 55, 0, 0.12);
+  --shadow-md: 0 8px 20px rgba(80, 55, 0, 0.16);
+  --shadow-lg: 0 12px 32px rgba(80, 55, 0, 0.20);
+
+  --shadow-pressed: inset 0 3px 8px rgba(80, 55, 0, 0.18);
+
+  /* Containers */
+  --container-narrow: 680px;
+  --container-wide: 1200px;
 }
 
 @layer base {
   body {
     @apply bg-background text-on-surface;
   }
+
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-primary;
   }
