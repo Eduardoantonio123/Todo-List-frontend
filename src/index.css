@@ -2,16 +2,16 @@
 
 @theme {
   /* Cores principais */
-  --color-background: #FAE653;
-  --color-surface: #FABF00;
-  --color-surface-raised: #FADB00;
+  --color-background: #FFFBEA;
+  --color-surface: #FFFFFF;
+  --color-surface-raised: #FAE653;
 
   /* Tipografia */
   --color-on-surface: #3D3000;
   --color-on-surface-muted: #756000;
 
   /* Bordas */
-  --color-outline: #D9A900;
+  --color-outline: #E9DFAF;
 
   /* Cores de ação */
   --color-primary: #FAA000;
@@ -47,11 +47,11 @@
   --radius-lg: 32px;
 
   /* Sombras */
-  --shadow-sm: 0 4px 12px rgba(80, 55, 0, 0.12);
-  --shadow-md: 0 8px 20px rgba(80, 55, 0, 0.16);
-  --shadow-lg: 0 12px 32px rgba(80, 55, 0, 0.20);
+  --shadow-sm: 0 2px 8px rgba(80, 55, 0, 0.06);
+  --shadow-md: 0 6px 16px rgba(80, 55, 0, 0.08);
+  --shadow-lg: 0 12px 28px rgba(80, 55, 0, 0.10);
 
-  --shadow-pressed: inset 0 3px 8px rgba(80, 55, 0, 0.18);
+  --shadow-pressed: inset 0 3px 8px rgba(80, 55, 0, 0.12);
 
   /* Containers */
   --container-narrow: 680px;
